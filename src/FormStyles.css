@@ -1,0 +1,46 @@
+.flex {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+#modal {
+}
+#modal-content {
+  background: white;
+}
+#loan-form {
+  background: rebeccapurple;
+  color: white;
+  padding: 20px;
+  border-radius: 20px;
+  box-shadow: 0px 10px 10px rgba(0, 0, 0, 0.4);
+  width: 50%;
+}
+label {
+  margin-top: 10px;
+}
+
+input,
+select {
+  width: 100%;
+  height: 30px;
+  border: none;
+}
+#submit-loan-btn {
+  margin-top: 20px;
+  border: none;
+  font-size: 20px;
+  padding: 10px;
+  border-radius: 5px;
+  background: rgb(211, 0, 127);
+  color: white;
+}
+hr {
+  width: 100%;
+}
+.disabled{
+
+background : gray !important;
+
+}

@@ -1,7 +1,24 @@
+body {
+  background: rgb(10, 0, 53);
+}
+
 .App {
   text-align: center;
 }
-
+#modal {
+  position: absolute;
+  background: rgba(0, 0, 0, 0.55);
+  width: 100vw;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+#modal-content {
+  background: white;
+  color: green;
+  width: 90%;
+}
 .App-logo {
   height: 40vmin;
   pointer-events: none;

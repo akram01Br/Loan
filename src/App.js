@@ -1,24 +1,21 @@
-import logo from './logo.svg';
-import './App.css';
-
+import logo from "./logo.svg";
+import "./App.css";
+import LoanForm from "./LoanForm";
+import {  UserContext  } from "./contexts/UserContext";
 function App() {
+  const title = "Loan Project"
   return (
-    <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
+    <UserContext.Provider  value={
+      {
+        userName: "akram",
+        email: "akram@",
+        name:'akram'
+      }
+    }>
+    <div className="App" style={{ marginTop: "250px" }}>
+      <LoanForm />
     </div>
+    </UserContext.Provider>
   );
 }
 
